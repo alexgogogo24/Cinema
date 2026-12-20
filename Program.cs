@@ -13,7 +13,7 @@ namespace Cinema
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Hall4Form());
+            Application.Run(new SessionAddForm());
         }
     }
 }
